@@ -1,0 +1,1 @@
+This repository contains my learning notes on Python Garbage Collection. I explored how Python manages memory automatically, removes unused objects, and optimizes memory usage. This learning helped me understand the role of garbage collection in improving application performance and efficient memory management.
