@@ -1,0 +1,15 @@
+import gc
+
+print("GC Status:", gc.isenabled())
+
+print("Count:", gc.get_count())
+print("Threshold:", gc.get_threshold())
+
+gc.disable()
+print("After Disable:", gc.isenabled())
+
+gc.enable()
+print("After Enable:", gc.isenabled())
+
+collected = gc.collect()
+print("Collected Objects:", collected)
